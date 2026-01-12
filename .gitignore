@@ -1,0 +1,10 @@
+__pycache__/
+.env
+*.pkl
+*.csv
+*.pyc
+logs/security_logs.csv
+models/behavior_model.pkl
+venv/
+.idea/
+.vscode/
